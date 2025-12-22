@@ -1,42 +1,46 @@
-# Nuxt 3 Minimal Starter
+# WeatherApp - Nuxt 3 ile Hava Durumu Uygulaması
 
-Look at the [Nuxt 3 documentation](https://nuxt.com/docs/getting-started/introduction) to learn more.
+![Uygulama Arayüzü](./public/kapak.png)
 
-## Setup
+Bu proje, Nuxt 3 kullanılarak geliştirilmiş modern, hızlı ve reaktif bir hava durumu uygulamasıdır. WeatherAPI'dan alınan anlık verileri gösterir, interaktif bir harita sunar ve hava durumuna göre dinamik aktivite önerilerinde bulunur.
 
-Make sure to install the dependencies:
+## ✨ Özellikler
 
-```bash
-# yarn
-yarn install
+- **Anlık Hava Durumu:** Şehir bazlı anlık sıcaklık, nem, rüzgar ve diğer hava durumu bilgileri.
+- **Modern Arayüz:** `@nuxt/ui` kütüphanesi ile tasarlanmış temiz ve kullanıcı dostu arayüz.
+- **Açık & Koyu Mod:** Tek tıkla değiştirilebilen aydınlık ve karanlık tema desteği.
+- **İnteraktif Harita:** Aranan konumu Leaflet haritası üzerinde görselleştirme.
+- **Akıllı Öneriler:** Hava durumuna göre dinamik olarak oluşturulan aktivite önerileri.
+- **Kayıtlı Konumlar:** Sık aranan şehirleri kaydedip tek tıkla hava durumunu görme.
 
-# npm
-npm install
+## 🛠️ Kullanılan Teknolojiler
 
-# pnpm
-pnpm install
-```
+- **Framework:** [Nuxt 3](https://nuxt.com/)
+- **UI Kütüphanesi:** [@nuxt/ui](https://ui.nuxt.com/) (Tailwind CSS üzerine kurulu)
+- **State Management:** [Pinia](https://pinia.vuejs.org/)
+- **Harita:** [Leaflet.js](https://leafletjs.com/) via [@nuxtjs/leaflet](https://github.com/nuxt-modules/leaflet)
+- **API:** [WeatherAPI](https://www.weatherapi.com/)
+- **Dil:** TypeScript
 
-## Development Server
+## 🚀 Kurulum ve Başlatma
 
-Start the development server on http://localhost:3000
+1.  **Projeyi klonlayın ve dizine gidin.**
 
-```bash
-npm run dev
-```
+2.  **Gerekli paketleri yükleyin:**
+    ```bash
+    npm install
+    ```
 
-## Production
+3.  **`.env` dosyasını oluşturun:**
+    Projenin ana dizininde bir `.env` dosyası oluşturun ve API anahtarlarınızı aşağıdaki gibi ekleyin:
+    ```
+    WEATHER_API_KEY=YOUR_WEATHER_API_KEY
+    GEMINI_API_KEY=YOUR_GEMINI_API_KEY
+    ```
 
-Build the application for production:
+4.  **Geliştirme sunucusunu başlatın:**
+    ```bash
+    npm run dev
+    ```
 
-```bash
-npm run build
-```
-
-Locally preview production build:
-
-```bash
-npm run preview
-```
-
-Check out the [deployment documentation](https://nuxt.com/docs/getting-started/deployment) for more information.
+5.  **Uygulamayı tarayıcıda açın:** [http://localhost:3000](http://localhost:3000)
